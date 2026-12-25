@@ -70,12 +70,6 @@ def pixel(x, y, ouverture, rx, ry, pupille, t):
     r = math.hypot(dx, dy)
     ombre = doux((y - haut) / 0.35)  # ombre de la paupière supérieure
 
-    # reflets
-    if math.hypot(dx + 0.34, dy + 0.34) < 0.17:
-        return "O", (255, 255, 255)
-    if math.hypot(dx - 0.33, dy - 0.3) < 0.08:
-        return "o", (255, 200, 200)
-
     if r < 1.0:
         angle = math.atan2(dy, dx)
         # pupille en fente, comme un reptile
